@@ -342,7 +342,7 @@ or a fellow developer wanting to build something cool together—<br>
 <a href="https://t.me/bi_buk">
   <img src="https://img.shields.io/badge/Message_on_Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
 </a>
-<a href="https://instagram.com/mehran.9401">
+<a href="https://instagram.com/mehran.gh.dev">
   <img src="https://img.shields.io/badge/Follow_on_Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
 </a>
 
