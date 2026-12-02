@@ -85,10 +85,11 @@ To me, great software isn’t just about clean code; it’s about <strong>respec
 </p>
 
 <p align="center">
-  <a href="https://t.me/bi_buk"><img src="https://img.shields.io/badge/Telegram-@bi__buk-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/mehran-gh-dev"><img src="https://img.shields.io/badge/LinkedIn-mehran--gh--dev-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:mehranghadirian01@outlook.com"><img src="https://img.shields.io/badge/Email-mehranghadirian01@outlook.com-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" /></a>
-  <a href="https://instagram.com/mehran.gh.dev"><img src="https://img.shields.io/badge/Instagram-@mehran.gh.dev-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://t.me/bi_buk" title="Telegram"><img src="https://cdn.simpleicons.org/telegram/26A5E4" height="42" alt="Telegram" /></a>
+  <a href="https://www.linkedin.com/in/mehran-gh-dev" title="LinkedIn"><img src="https://skillicons.dev/icons?i=linkedin" height="42" alt="LinkedIn" /></a>
+  <a href="https://x.com/mehrangh_dev" title="X"><img src="https://skillicons.dev/icons?i=twitter" height="42" alt="X" /></a>
+  <a href="mailto:mehranghadirian01@outlook.com" title="Email"><img src="https://skillicons.dev/icons?i=gmail" height="42" alt="Email" /></a>
+  <a href="https://instagram.com/mehran.gh.dev" title="Instagram"><img src="https://skillicons.dev/icons?i=instagram" height="42" alt="Instagram" /></a>
 </p>
 
 <p align="center">
