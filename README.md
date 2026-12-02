@@ -10,7 +10,7 @@
 
 ---
 
-## <img src="./assets/icons/wave.svg" width="28" height="28" align="top" alt="" /> About Me (From My Own Voice)
+## <img src="./assets/icons/wave.svg" width="28" height="28" align="top" alt="" /> About Me
 
 <p align="justify">
 I’m <strong>Mehran Ghadirian</strong> - a software engineer who refuses to stay in one lane. My journey started with a fascination for how hardware executes code, and it grew into a obsession with building software that feels <em>right</em> on every layer of the stack.
