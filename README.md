@@ -81,17 +81,22 @@ To me, great software isn’t just about clean code; it’s about <strong>respec
 ## <img src="./assets/icons/mail.svg" width="28" height="28" align="top" alt="" /> Let's Connect
 
 <p align="center">
-  <em>Good software starts with a conversation. Let's have one.</em>
+  <em>&ldquo;Good software starts with a conversation. Let's have one.&rdquo;</em>
 </p>
 
+<br/>
 <p align="center">
-  <a href="https://t.me/bi_buk" title="Telegram"><img src="https://cdn.simpleicons.org/telegram/26A5E4" height="42" alt="Telegram" /></a>
-  <a href="https://www.linkedin.com/in/mehran-gh-dev" title="LinkedIn"><img src="https://skillicons.dev/icons?i=linkedin" height="42" alt="LinkedIn" /></a>
-  <a href="https://x.com/mehrangh_dev" title="X"><img src="https://skillicons.dev/icons?i=twitter" height="42" alt="X" /></a>
-  <a href="mailto:mehranghadirian01@outlook.com" title="Email"><img src="https://skillicons.dev/icons?i=gmail" height="42" alt="Email" /></a>
-  <a href="https://instagram.com/mehran.gh.dev" title="Instagram"><img src="https://skillicons.dev/icons?i=instagram" height="42" alt="Instagram" /></a>
+  <a href="https://t.me/bi_buk" title="Telegram"><img src="./assets/icons/telegram.svg" height="44" alt="Telegram" /></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/mehran-gh-dev" title="LinkedIn"><img src="https://skillicons.dev/icons?i=linkedin" height="44" alt="LinkedIn" /></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://x.com/mehrangh_dev" title="X"><img src="https://skillicons.dev/icons?i=twitter" height="44" alt="X" /></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="mailto:mehranghadirian01@outlook.com" title="Email"><img src="https://skillicons.dev/icons?i=gmail" height="44" alt="Email" /></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://instagram.com/mehran.gh.dev" title="Instagram"><img src="https://skillicons.dev/icons?i=instagram" height="44" alt="Instagram" /></a>
 </p>
-
+<br/>
 <p align="center">
   <sub><img src="./assets/icons/zap.svg" width="14" height="14" align="top" alt="" /> Telegram replies fastest · everything else is welcome</sub>
 </p>
