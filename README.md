@@ -68,21 +68,6 @@ To me, great software isn’t just about clean code; it’s about <strong>respec
 
 ---
 
-## <img src="./assets/icons/snake.svg" width="28" height="28" align="top" alt="" /> Watch My Contributions Get Eaten (Snake Animation)
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MehranQadirian/MehranQadirian/output/github-snake-dark.svg">
-    <img width="900em" alt="Snake animation" src="https://raw.githubusercontent.com/MehranQadirian/MehranQadirian/output/github-snake.svg">
-  </picture>
-</p>
-
-<p align="center">
-  <em>The snake slithers through my commit graph - a playful reminder that consistency eats chaos.</em>
-</p>
-
----
-
 ## <img src="./assets/icons/message-circle.svg" width="28" height="28" align="top" alt="" /> A Quote I Live By
 
 <p align="center">
