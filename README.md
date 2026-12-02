@@ -92,7 +92,7 @@ To me, great software isn’t just about clean code; it’s about <strong>respec
   &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://x.com/mehrangh_dev" title="X"><img src="https://skillicons.dev/icons?i=twitter" height="44" alt="X" /></a>
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="mailto:mehranghadirian01@outlook.com" title="Email"><img src="https://skillicons.dev/icons?i=gmail" height="44" alt="Email" /></a>
+  <a href="mailto:mehranghadirian01@gmail.com" title="Email"><img src="https://skillicons.dev/icons?i=gmail" height="44" alt="Email" /></a>
   &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://instagram.com/mehran.gh.dev" title="Instagram"><img src="https://skillicons.dev/icons?i=instagram" height="44" alt="Instagram" /></a>
 </p>
